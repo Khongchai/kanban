@@ -1,0 +1,12 @@
+{
+    "driverId": "khongchai.kanban",
+    "driverName": "Kanban",
+    "driverVersion": "0.1.0",
+    "description": "Kanban boards made of frames. Drop a card into a column and it snaps into place; drag columns to reorder them. Add cards and columns with one click.",
+    "main": "main.js",
+    "icon": "icon.svg",
+    "permissions": [
+        "dom",
+        "scene"
+    ]
+}
