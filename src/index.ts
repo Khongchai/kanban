@@ -26,7 +26,7 @@ import {
     previewElements,
 } from "./schemas";
 
-const ACTION_BUTTON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="9.5" y="4" width="5" height="10" rx="1.5"/><rect x="16" y="4" width="5" height="13" rx="1.5"/></svg>`;
+const ACTION_BUTTON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5.5" fill="#2563eb"/><rect x="4" y="4.5" width="4.6" height="15" rx="1.2" fill="#ffffff" fill-opacity="0.22"/><rect x="9.7" y="4.5" width="4.6" height="15" rx="1.2" fill="#ffffff" fill-opacity="0.22"/><rect x="15.4" y="4.5" width="4.6" height="15" rx="1.2" fill="#ffffff" fill-opacity="0.22"/><rect x="4.7" y="5.4" width="3.2" height="3.1" rx="0.7" fill="#ffffff"/><rect x="4.7" y="9.3" width="3.2" height="3.1" rx="0.7" fill="#ffffff"/><rect x="4.7" y="13.2" width="3.2" height="3.1" rx="0.7" fill="#ffffff"/><rect x="10.4" y="5.4" width="3.2" height="3.1" rx="0.7" fill="#fde68a"/><rect x="10.4" y="9.3" width="3.2" height="3.1" rx="0.7" fill="#fde68a"/><rect x="16.1" y="5.4" width="3.2" height="3.1" rx="0.7" fill="#bbf7d0"/></svg>`;
 
 const GESTURE_SETTLE_MS = 80;
 const PREVIEW_REFRESH_DEBOUNCE_MS = 250;
